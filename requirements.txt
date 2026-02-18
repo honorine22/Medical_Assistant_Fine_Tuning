@@ -1,0 +1,11 @@
+torch
+transformers
+peft
+trl
+bitsandbytes
+datasets
+evaluate
+rouge_score
+gradio
+accelerate
+scipy
